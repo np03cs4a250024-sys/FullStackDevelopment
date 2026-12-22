@@ -1,0 +1,46 @@
+h1 {
+	color:red;
+	background-color: darkblue;
+	text-align: center;
+}
+.card {
+    color:red;
+	background-color: darkblue;
+	text-align: center;
+	margin:20px;
+	border: 20px solid black;
+}
+table {
+	text-align: center;
+	font-size: 50px;
+	background-color: orangered;
+    margin: 10px;
+    border: 20px solid black;
+}
+button{
+	border: 10px solid black;
+	font-size:40px;
+}
+body{
+  background-color: deeppink;
+}
+form{
+	color:red;
+	background-color: darkblue;
+	text-align: center;
+}
+label{
+	color:greenyellow;
+}
+input{
+	color: red;
+}
+select{
+	color:red;
+}
+option{
+	color:pink;
+}
+.cards{
+	display:;
+}
